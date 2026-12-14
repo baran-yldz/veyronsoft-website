@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --background: #080b14;
+  --foreground: #eef0f8;
+  --accent: #7c6fff;
+  --accent2: #00e5ff;
+  --card: #0e1220;
+  --border: #1c2236;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #a78bfa 0%, #38bdf8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glow {
+  box-shadow: 0 0 40px rgba(124, 111, 255, 0.25);
+}
+
+.glow-hover:hover {
+  box-shadow: 0 0 40px rgba(124, 111, 255, 0.2);
+  transition: box-shadow 0.3s ease;
+}
+
+.card-bg {
+  background: linear-gradient(135deg, #0e1220 0%, #111827 100%);
+}
