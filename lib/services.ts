@@ -375,7 +375,7 @@ export const services: Service[] = [
       "FPGA tabanlı gömülü sistem tasarımı ve donanım-yazılım entegrasyon çözümleri.",
     metaTitle: "FPGA & Gömülü Sistem Yazılım Geliştirme",
     metaDescription:
-      "3 yıllık FPGA deneyimiyle VHDL/Verilog donanım-yazılım entegrasyonu. Prototipten üretime uçtan uca çözüm. Ücretsiz teklif alın.",
+      "2+ yıllık FPGA deneyimiyle VHDL/Verilog donanım-yazılım entegrasyonu. Prototipten üretime uçtan uca çözüm. Ücretsiz teklif alın.",
     keywords: [
       "gömülü sistem",
       "fpga geliştirme",
@@ -385,7 +385,7 @@ export const services: Service[] = [
     ],
     h1: "Gömülü Sistem & FPGA Yazılımı",
     intro:
-      "FPGA tabanlı gömülü sistem tasarımı üzerine 3 yıllık deneyimle, donanımınıza özel yazılım çözümleri geliştiriyorum. Talepleriniz gömülü sistem çözümlerimizle hayat bulsun.",
+      "FPGA tabanlı gömülü sistem tasarımı üzerine 2+ yıllık deneyimle, donanımınıza özel yazılım çözümleri geliştiriyorum. Talepleriniz gömülü sistem çözümlerimizle hayat bulsun.",
     highlights: [
       { title: "FPGA Tasarımı", desc: "VHDL/Verilog ile paralel işlem gerektiren, yüksek performanslı donanım çözümleri." },
       { title: "Donanım-Yazılım Entegrasyonu", desc: "Donanımınızla uyumlu, güvenilir gömülü yazılım geliştiriyorum." },
@@ -399,7 +399,7 @@ export const services: Service[] = [
       { step: "04", title: "Devreye Alma", desc: "Kurulum, devreye alma ve teknik destek sağlıyorum." },
     ],
     faq: [
-      { q: "Gömülü sistemlerde ne kadar deneyiminiz var?", a: "FPGA tabanlı gömülü sistem tasarımında 3 yıllık deneyime sahibim, VHDL/Verilog ile donanım-yazılım entegrasyon projeleri geliştiriyorum." },
+      { q: "Gömülü sistemlerde ne kadar deneyiminiz var?", a: "FPGA tabanlı gömülü sistem tasarımında 2+ yıllık deneyime sahibim, VHDL/Verilog ile donanım-yazılım entegrasyon projeleri geliştiriyorum." },
       { q: "Hangi teknolojilerle çalışıyorsunuz?", a: "Öncelikle FPGA (VHDL/Verilog) üzerine yoğunlaşıyorum, projenin ihtiyacına göre mikrodenetleyici tabanlı çözümleri de değerlendirebiliyoruz." },
       { q: "Mevcut donanımıma yazılım çözümü ekleyebilir misiniz?", a: "Evet. Mevcut donanımınızı inceleyip projenize uygun gömülü yazılım çözümü geliştirebilirim." },
       { q: "Bursa dışından da proje alıyor musunuz?", a: "Evet, Bursa merkezliyim ancak Türkiye genelinde ve yurt dışında uzaktan projelere de destek verebiliyorum." },
@@ -421,7 +421,7 @@ export const services: Service[] = [
       ],
       h1: "Embedded Systems & FPGA Development",
       intro:
-        "With 3 years of experience in FPGA-based embedded system design, I build software solutions tailored to your hardware. Every request meets its embedded systems solution.",
+        "With 2+ years of experience in FPGA-based embedded system design, I build software solutions tailored to your hardware. Every request meets its embedded systems solution.",
       highlights: [
         { title: "FPGA Design", desc: "High-performance, parallel-processing hardware solutions built with VHDL/Verilog." },
         { title: "Hardware-Software Integration", desc: "Reliable embedded software built to work seamlessly with your hardware." },
@@ -435,7 +435,7 @@ export const services: Service[] = [
         { step: "04", title: "Commissioning", desc: "I provide installation, commissioning and technical support." },
       ],
       faq: [
-        { q: "How much experience do you have with embedded systems?", a: "I have 3 years of experience in FPGA-based embedded system design, building hardware-software integration projects with VHDL/Verilog." },
+        { q: "How much experience do you have with embedded systems?", a: "I have 2+ years of experience in FPGA-based embedded system design, building hardware-software integration projects with VHDL/Verilog." },
         { q: "Which technologies do you work with?", a: "I focus mainly on FPGA (VHDL/Verilog), and depending on the project we can also consider microcontroller-based solutions." },
         { q: "Can you add a software solution to my existing hardware?", a: "Yes. I can review your existing hardware and develop an embedded software solution suited to your project." },
         { q: "Do you take projects outside Bursa?", a: "Yes, I'm based in Bursa but support remote projects across Turkey and internationally." },
@@ -457,7 +457,7 @@ export const services: Service[] = [
       ],
       h1: "Embedded Systeme & FPGA-Entwicklung",
       intro:
-        "Mit 3 Jahren Erfahrung im FPGA-basierten Embedded-System-Design entwickle ich Softwarelösungen, die genau auf Ihre Hardware zugeschnitten sind. Jede Anfrage findet ihre Embedded-Lösung.",
+        "Mit über 2 Jahren Erfahrung im FPGA-basierten Embedded-System-Design entwickle ich Softwarelösungen, die genau auf Ihre Hardware zugeschnitten sind. Jede Anfrage findet ihre Embedded-Lösung.",
       highlights: [
         { title: "FPGA-Design", desc: "Hochleistungslösungen mit paralleler Verarbeitung, entwickelt mit VHDL/Verilog." },
         { title: "Hardware-Software-Integration", desc: "Zuverlässige Embedded Software, die nahtlos mit Ihrer Hardware zusammenarbeitet." },
@@ -471,7 +471,7 @@ export const services: Service[] = [
         { step: "04", title: "Inbetriebnahme", desc: "Ich übernehme Installation, Inbetriebnahme und technischen Support." },
       ],
       faq: [
-        { q: "Wie viel Erfahrung haben Sie mit Embedded-Systemen?", a: "Ich habe 3 Jahre Erfahrung im FPGA-basierten Embedded-System-Design und entwickle Hardware-Software-Integrationsprojekte mit VHDL/Verilog." },
+        { q: "Wie viel Erfahrung haben Sie mit Embedded-Systemen?", a: "Ich habe über 2 Jahre Erfahrung im FPGA-basierten Embedded-System-Design und entwickle Hardware-Software-Integrationsprojekte mit VHDL/Verilog." },
         { q: "Mit welchen Technologien arbeiten Sie?", a: "Ich konzentriere mich hauptsächlich auf FPGA (VHDL/Verilog); je nach Projekt können wir auch mikrocontrollerbasierte Lösungen in Betracht ziehen." },
         { q: "Können Sie eine Softwarelösung zu meiner bestehenden Hardware hinzufügen?", a: "Ja. Ich kann Ihre bestehende Hardware prüfen und eine passende Embedded-Software-Lösung für Ihr Projekt entwickeln." },
         { q: "Nehmen Sie auch Projekte außerhalb von Bursa an?", a: "Ja, ich bin in Bursa ansässig, unterstütze aber auch Remote-Projekte in der gesamten Türkei und international." },

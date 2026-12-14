@@ -22,7 +22,7 @@ export const projects: Project[] = [
     tr: {
       title: "Perakende Sektöründe Fiyat & Stok Sorgulama Uygulaması",
       client: "Bir perakende zinciri",
-      tags: ["Android", "iOS", "ERP Entegrasyonu", "React Native"],
+      tags: ["Android", "iOS", "ERP Entegrasyonu", "Capacitor"],
       challenge:
         "Mağaza personeli, ürün fiyat ve stok bilgisine ulaşmak için ayrı el terminali cihazlarına ya da merkezi sisteme bağımlıydı; bu da süreçleri yavaşlatıyor ve fazladan personel ihtiyacı doğuruyordu.",
       solution:
@@ -33,7 +33,7 @@ export const projects: Project[] = [
     en: {
       title: "Retail Price & Stock Lookup Application",
       client: "A retail chain",
-      tags: ["Android", "iOS", "ERP Integration", "React Native"],
+      tags: ["Android", "iOS", "ERP Integration", "Capacitor"],
       challenge:
         "Store staff depended on separate handheld terminals or the central system to check product prices and stock, slowing down store operations and requiring extra staff.",
       solution:
@@ -44,7 +44,7 @@ export const projects: Project[] = [
     de: {
       title: "Preis- & Bestandsabfrage-App für den Einzelhandel",
       client: "Eine Einzelhandelskette",
-      tags: ["Android", "iOS", "ERP-Integration", "React Native"],
+      tags: ["Android", "iOS", "ERP-Integration", "Capacitor"],
       challenge:
         "Das Verkaufspersonal war auf separate Handheld-Terminals oder das zentrale System angewiesen, um Produktpreise und Bestände zu prüfen, was die Filialabläufe verlangsamte und zusätzliches Personal erforderte.",
       solution:
@@ -57,37 +57,37 @@ export const projects: Project[] = [
     slug: "kurumsal-erp-sistemi",
     color: "from-[#a78bfa] to-[#7c6fff]",
     tr: {
-      title: "100-200 Çalışanlı Bir Firma İçin Uçtan Uca ERP Sistemi",
-      client: "Orta ölçekli bir üretim/ticaret firması",
-      tags: ["Web Uygulaması", "ERP", "Mobil Uyumlu"],
+      title: "Uçak Bakım Firması İçin Web Tabanlı ERP Sistemi",
+      client: "Bir uçak bakım firması",
+      tags: ["Web Uygulaması", "ERP", "Python / Flask", "Mobil Uyumlu"],
       challenge:
-        "Firma; stok, muhasebe, üretim ve müşteri ilişkileri gibi kritik süreçlerini dağınık, birbirinden kopuk yöntemlerle yönetiyordu.",
+        "İş emirleri, uçuşa elverişlilik, stok ve faturalama gibi süreçlerin tek bir web tabanlı sistemde yönetilmesi gerekiyordu.",
       solution:
-        "Web tabanlı ve mobil uyumlu, firmanın ihtiyaç duyduğu hemen her süreci (stok, muhasebe, üretim, CRM ve daha fazlası) tek çatı altında toplayan uçtan uca bir ERP sistemi geliştirdik.",
+        "Bir ekip projesi olarak geliştirilen ERP sisteminde yer aldık. Sunucu kurulumundan VPS üzerinde yayına almaya kadar canlıya geçişin tamamını üstlendik; menü yapısını ve giriş sayfasını yeniden tasarladık, arayüzü mobil uyumlu hale getirdik.",
       result:
-        "Web tabanlı ve mobil uyumlu yapısı sayesinde kullanımı çok kolaylaştı; ekip herhangi bir cihazdan, herhangi bir yerden sisteme erişebildi.",
+        "Sistem canlıya alındı; mobil uyumlu arayüzü sayesinde farklı cihazlardan kullanılabiliyor.",
     },
     en: {
-      title: "End-to-End ERP System for a 100-200 Employee Company",
-      client: "A mid-sized manufacturing/trading company",
-      tags: ["Web Application", "ERP", "Mobile-Friendly"],
+      title: "Web-Based ERP System for an Aircraft Maintenance Company",
+      client: "An aircraft maintenance company",
+      tags: ["Web Application", "ERP", "Python / Flask", "Mobile-Friendly"],
       challenge:
-        "The company managed critical processes like inventory, accounting, production and customer relations through scattered, disconnected methods.",
+        "Processes such as work orders, airworthiness, inventory and invoicing had to be managed in a single web-based system.",
       solution:
-        "We built an end-to-end, web-based and mobile-friendly ERP system that brought together nearly every process the company needed — inventory, accounting, production, CRM and more — under one roof.",
+        "We were part of the team behind the ERP system. We handled the entire go-live, from server setup to deployment on a VPS, redesigned the navigation and login page, and made the layout responsive.",
       result:
-        "Thanks to its web-based, mobile-friendly design, the system was easy to use, letting the team access it from any device, from anywhere.",
+        "The system went live, and its responsive layout makes it usable on different devices.",
     },
     de: {
-      title: "Durchgängiges ERP-System für ein Unternehmen mit 100-200 Mitarbeitern",
-      client: "Ein mittelständisches Produktions-/Handelsunternehmen",
-      tags: ["Webanwendung", "ERP", "Mobilfreundlich"],
+      title: "Webbasiertes ERP-System für ein Flugzeugwartungsunternehmen",
+      client: "Ein Flugzeugwartungsunternehmen",
+      tags: ["Webanwendung", "ERP", "Python / Flask", "Mobilfreundlich"],
       challenge:
-        "Das Unternehmen verwaltete kritische Prozesse wie Lagerhaltung, Buchhaltung, Produktion und Kundenbeziehungen über verstreute, nicht verbundene Methoden.",
+        "Prozesse wie Arbeitsaufträge, Lufttüchtigkeit, Lagerhaltung und Rechnungsstellung sollten in einem einzigen webbasierten System verwaltet werden.",
       solution:
-        "Wir haben ein durchgängiges, webbasiertes und mobilfreundliches ERP-System entwickelt, das nahezu alle vom Unternehmen benötigten Prozesse — Lagerhaltung, Buchhaltung, Produktion, CRM und mehr — unter einem Dach vereint.",
+        "Wir waren Teil des Teams hinter dem ERP-System. Wir haben den gesamten Go-live übernommen, von der Servereinrichtung bis zur Bereitstellung auf einem VPS, die Navigation und die Login-Seite neu gestaltet und das Layout responsiv gemacht.",
       result:
-        "Dank der webbasierten, mobilfreundlichen Gestaltung war das System einfach zu bedienen, und das Team konnte von jedem Gerät und von überall darauf zugreifen.",
+        "Das System ist live gegangen und lässt sich dank des responsiven Layouts auf verschiedenen Geräten nutzen.",
     },
   },
   {
@@ -96,33 +96,33 @@ export const projects: Project[] = [
     tr: {
       title: "İnsan Hakları Amaçlı Görüntüden Yazı Tespiti ve Çeviri Projesi",
       client: "Kâr amacı gütmeyen bir insan hakları girişimi",
-      tags: ["Python", "OpenCV", "Görüntü İşleme", "OCR"],
+      tags: ["OpenCV", "Görüntü İşleme", "OCR"],
       challenge:
         "Kriz bölgelerinde çekilen gerçek fotoğraflardaki pankart ve yazılı materyaller standart olmayan yazı tipleriyle yazıldığı için, bu içeriklerin otomatik olarak okunup çevrilmesi zordu.",
       solution:
-        "Python ve OpenCV kullanarak, gerçek fotoğraflardaki standart olmayan yazı tiplerini tespit edebilen bir görüntü işleme sistemi geliştirdik; tespit edilen Arapça metinler otomatik olarak çevrilerek insan hakları çalışmalarına destek sağlandı.",
+        "OpenCV kullanarak, gerçek fotoğraflardaki standart olmayan yazı tiplerini tespit edebilen bir görüntü işleme sistemi geliştirdik; tespit edilen Arapça metinler otomatik olarak çevrilerek insan hakları çalışmalarına destek sağlandı.",
       result:
         "Proje, kriz bölgelerindeki görsel içeriklerin hızlıca analiz edilip anlamlandırılmasına yardımcı oldu ve insan hakları savunuculuğu çalışmalarına teknik katkı sağladı.",
     },
     en: {
       title: "Text Detection & Translation from Images for a Human Rights Project",
       client: "A non-profit human rights initiative",
-      tags: ["Python", "OpenCV", "Image Processing", "OCR"],
+      tags: ["OpenCV", "Image Processing", "OCR"],
       challenge:
         "Banners and written material photographed in crisis regions used non-standard fonts, making it difficult to automatically read and translate the content.",
       solution:
-        "Using Python and OpenCV, we built an image-processing system that could detect non-standard fonts in real photographs; the detected Arabic text was then automatically translated to support human rights research.",
+        "Using OpenCV, we built an image-processing system that could detect non-standard fonts in real photographs; the detected Arabic text was then automatically translated to support human rights research.",
       result:
         "The project helped analyze and make sense of visual material from crisis regions quickly, providing technical support to human rights advocacy work.",
     },
     de: {
       title: "Texterkennung & Übersetzung aus Bildern für ein Menschenrechtsprojekt",
       client: "Eine gemeinnützige Menschenrechtsinitiative",
-      tags: ["Python", "OpenCV", "Bildverarbeitung", "OCR"],
+      tags: ["OpenCV", "Bildverarbeitung", "OCR"],
       challenge:
         "Banner und schriftliches Material, die in Krisenregionen fotografiert wurden, verwendeten nicht standardmäßige Schriftarten, was das automatische Lesen und Übersetzen der Inhalte erschwerte.",
       solution:
-        "Mit Python und OpenCV haben wir ein Bildverarbeitungssystem entwickelt, das nicht standardmäßige Schriftarten in echten Fotografien erkennen kann; die erkannten arabischen Texte wurden automatisch übersetzt, um die Menschenrechtsarbeit zu unterstützen.",
+        "Mit OpenCV haben wir ein Bildverarbeitungssystem entwickelt, das nicht standardmäßige Schriftarten in echten Fotografien erkennen kann; die erkannten arabischen Texte wurden automatisch übersetzt, um die Menschenrechtsarbeit zu unterstützen.",
       result:
         "Das Projekt half dabei, visuelles Material aus Krisenregionen schnell zu analysieren und einzuordnen, und leistete einen technischen Beitrag zur Menschenrechtsarbeit.",
     },

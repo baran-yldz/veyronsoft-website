@@ -188,7 +188,7 @@ export default function HeroSection({ lang = "tr" }: { lang?: Lang }) {
 
         {/* Tech badges */}
         <div className="flex flex-wrap justify-center gap-2">
-          {["React", "Next.js", "Swift", "Kotlin", "STM32", "FPGA", "OpenAI", "TypeScript", "Firebase", "FreeRTOS"].map((t) => (
+          {["React", "Next.js", "TypeScript", "Capacitor", "Swift", "Kotlin", "FPGA", "VHDL", "OpenAI", "Firebase"].map((t) => (
             <span
               key={t}
               className="px-2.5 sm:px-3 py-1.5 text-[11px] sm:text-xs rounded-lg bg-[#0e1220] border border-[#1c2236] text-[#00e5ff] font-mono"

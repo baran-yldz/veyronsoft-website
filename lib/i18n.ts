@@ -44,7 +44,7 @@ export const t = {
         },
         {
           title: "Embedded & FPGA",
-          description: "FPGA tabanlı gömülü sistem tasarımı ve donanım-yazılım entegrasyonu. 3 yıllık FPGA deneyimi.",
+          description: "FPGA tabanlı gömülü sistem tasarımı ve donanım-yazılım entegrasyonu. 2+ yıllık FPGA deneyimi.",
           features: ["FPGA (VHDL/Verilog)", "Donanım-Yazılım Entegrasyonu"],
         },
       ],
@@ -156,7 +156,7 @@ export const t = {
         },
         {
           title: "Embedded & FPGA",
-          description: "FPGA-based embedded system design and hardware-software integration. 3 years of FPGA experience.",
+          description: "FPGA-based embedded system design and hardware-software integration. 2+ years of FPGA experience.",
           features: ["FPGA (VHDL/Verilog)", "Hardware-Software Integration"],
         },
       ],
@@ -268,7 +268,7 @@ export const t = {
         },
         {
           title: "Embedded & FPGA",
-          description: "FPGA-basiertes Embedded-System-Design und Hardware-Software-Integration. 3 Jahre FPGA-Erfahrung.",
+          description: "FPGA-basiertes Embedded-System-Design und Hardware-Software-Integration. Über 2 Jahre FPGA-Erfahrung.",
           features: ["FPGA (VHDL/Verilog)", "Hardware-Software-Integration"],
         },
       ],
